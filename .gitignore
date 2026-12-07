@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.jnl
+*.db
+*.log
+*.jar
