@@ -52,4 +52,4 @@ The SQLite database (`relational.db`) is created locally. The script prints quer
 
 ## Scope and limitations
 
-This repository preserves the implementation submitted for the course. The README has been revised for portfolio presentation. Full execution depends on the local Blazegraph configuration and has not been independently revalidated for this version. Some citation filters operate on results retrieved from Blazegraph using pandas; the original timespan parser accepts whole-year duration strings such as `P5Y`.
+This repository preserves the implementation submitted for the course. The README has been revised for portfolio presentation. Running the project requires a properly configured Blazegraph instance. Some citation filters operate on results retrieved from Blazegraph using pandas; the original timespan parser accepts whole-year duration strings such as `P5Y`.
