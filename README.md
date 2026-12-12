@@ -53,3 +53,9 @@ The SQLite database (`relational.db`) is created locally. The script prints quer
 ## Scope and limitations
 
 This repository preserves the implementation submitted for the course. The README has been revised for portfolio presentation. Running the project requires a properly configured Blazegraph instance. Some citation filters operate on results retrieved from Blazegraph using pandas; the original timespan parser accepts whole-year duration strings such as `P5Y`.
+
+## Interactive Extension
+
+The original query engine was later extended into the [Bibliographic & Citation Explorer](https://github.com/shabnam-kishanifarahani/bibliographic-citation-explorer), introducing an interactive interface for bibliographic search, citation network exploration, self-citation analysis and data visualization.
+
+[Explore the Interactive Website](https://shabnam-kishanifarahani.github.io/bibliographic-citation-explorer/)
